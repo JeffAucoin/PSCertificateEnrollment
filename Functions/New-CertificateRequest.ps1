@@ -394,6 +394,7 @@ Function New-CertificateRequest {
 
     process {
 
+        # We need to define the Alternative Name Types for the Subject Alternative Name Extension
         $AlternativeNameType = @{
             XCN_CERT_ALT_NAME_UNKNOWN = 0
             XCN_CERT_ALT_NAME_OTHER_NAME = 1
